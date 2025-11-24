@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kraken - Developer Tools</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐙 Kraken</h1>
+            <p class="subtitle">A collection of useful developer tools</p>
+        </header>
+        
+        <main>
+            <div class="tools-grid">
+                {% for tool in tools %}
+                <a href="/tools/{{ tool.slug }}" class="tool-card">
+                    <h2>{{ tool.name }}</h2>
+                    <p>{{ tool.description }}</p>
+                </a>
+                {% endfor %}
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+

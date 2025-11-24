@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} - Kraken</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="back-link">← Back to Tools</a>
+            <h1>{{ title }}</h1>
+            <p class="subtitle">{{ description }}</p>
+        </header>
+        
+        <main>
+            <div id="tool-container" data-tool="{{ tool_id }}"></div>
+        </main>
+    </div>
+    
+    <script src="/static/js/tools.js"></script>
+</body>
+</html>
+
